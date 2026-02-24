@@ -22,6 +22,7 @@ import { useState, useEffect } from 'react';
 import ExperienceSection from './components/experience_section';
 import EducationSection from './components/education_section';
 import ContactForm from './contactform';
+import { Analytics } from '@vercel/analytics/react';
 
 // ===== MAIN APP COMPONENT =====
 function App() {
@@ -341,6 +342,8 @@ const projects = [
     
   </footer>
 
+      {/* ===== VERCEL WEB ANALYTICS ===== */}
+      <Analytics />
     </div>
 
     
