@@ -19,6 +19,7 @@ import {
   FiX,
 } from 'react-icons/fi';
 import { useState, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import ExperienceSection from './components/experience_section';
 import EducationSection from './components/education_section';
 import ContactForm from './contactform';
@@ -341,8 +342,8 @@ const projects = [
     
   </footer>
 
+      <Analytics />
     </div>
-
     
   );
 }
