@@ -10,6 +10,7 @@ import FirebaseLogo from './assets/Firebase.png';
 import GitLogo from './assets/Git.png';
 import projectImg1 from './assets/project.jpg';
 import projectImg2 from './assets/project2.jpg';
+import { Analytics } from "@vercel/analytics/next"
 
 import {
   FiGlobe,
@@ -340,7 +341,7 @@ const projects = [
     <div className="footer-left">© {new Date().getFullYear()} Designed By Suva</div>
     
   </footer>
-
+  <Analytics />
     </div>
 
     
