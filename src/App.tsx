@@ -10,7 +10,7 @@ import FirebaseLogo from './assets/Firebase.png';
 import GitLogo from './assets/Git.png';
 import projectImg1 from './assets/project.jpg';
 import projectImg2 from './assets/project2.jpg';
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from "@vercel/analytics/react"
 
 import {
   FiGlobe,
